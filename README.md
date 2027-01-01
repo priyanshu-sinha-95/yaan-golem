@@ -1,7 +1,7 @@
 # YAAN GOLEM
 Intelligence Beyond the Board. An independent chess-engine research project.
 
-Stage 1: complete chess rules and an interactive board. No engine yet.
+Stage 2: rules, board, and a first engine (alpha-beta, quiescence, material and piece-square tables).
 
 ## Put it online (no terminal needed)
 1. Unzip the download.
@@ -17,5 +17,6 @@ Double-clicking index.html does not work: browsers block JavaScript modules from
 - `css/style.css`: appearance (follows your light or dark setting)
 - `src/rules/chess.js`: rules, FEN, legal moves, game results
 - `src/gui/app.js`: board and buttons
+- `src/engine/`: `evaluate.js` (scoring), `search.js` (move search), `worker.js` (background thread)
 - `tests/perft.js`: rule tests. With Node.js installed, run `npm test`
 - `package.json`: tells Node how to run the tests

@@ -1,1 +1,1 @@
-{ "type": "module", "scripts": { "test": "node tests/perft.js" } }
+{ "type": "module", "scripts": { "test": "node tests/perft.js && node tests/engine.js" } }

@@ -16,12 +16,17 @@
       <button id="new">New game</button><button id="undo">Undo</button>
       <button id="redo">Redo</button><button id="flip">Flip board</button>
     </div>
+    <p>
+      <label>Engine plays <select id="engine"><option value="">Neither</option><option value="b" selected>Black</option><option value="w">White</option></select></label>
+      <label>Thinking time <select id="time"><option value="500">0.5 s</option><option value="2000" selected>2 s</option><option value="5000">5 s</option></select></label>
+    </p>
+    <p id="info"></p>
     <h2>Moves</h2>
     <p id="moves"></p>
     <label for="fen">Position (FEN)</label>
     <input id="fen" spellcheck="false">
     <button id="load">Load position</button>
-    <p class="note">Stage 1: two players on one screen. The engine arrives in Stage 2.</p>
+    <p class="note">Stage 2: play the first Yaan Golem engine, or choose Neither for two players.</p>
   </section>
 </main>
 <dialog id="promo">
