@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YAAN GOLEM</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><h1>YAAN GOLEM</h1><p>Intelligence Beyond the Board.</p></header>
+<main>
+  <div id="board" aria-label="Chessboard"></div>
+  <section>
+    <p id="status" role="status">Loading. If this stays, see the README.</p>
+    <div class="row">
+      <button id="new">New game</button><button id="undo">Undo</button>
+      <button id="redo">Redo</button><button id="flip">Flip board</button>
+    </div>
+    <h2>Moves</h2>
+    <p id="moves"></p>
+    <label for="fen">Position (FEN)</label>
+    <input id="fen" spellcheck="false">
+    <button id="load">Load position</button>
+    <p class="note">Stage 1: two players on one screen. The engine arrives in Stage 2.</p>
+  </section>
+</main>
+<dialog id="promo">
+  <form method="dialog">
+    <p>Promote to</p>
+    <button value="q">Queen</button><button value="r">Rook</button>
+    <button value="b">Bishop</button><button value="n">Knight</button>
+    <button value="">Cancel</button>
+  </form>
+</dialog>
+<script type="module" src="src/gui/app.js"></script>
+</body>
+</html>
