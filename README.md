@@ -1,22 +1,59 @@
 # YAAN GOLEM
-Intelligence Beyond the Board. An independent chess-engine research project.
 
-Stage 2: rules, board, and a first engine (alpha-beta, quiescence, material and piece-square tables).
+**Intelligence Beyond the Board.**
 
-## Put it online (no terminal needed)
-1. Unzip the download.
-2. On github.com, create a new public repository named `yaan-golem`.
-3. Click "uploading an existing file", drag in everything INSIDE the `yaan-golem` folder, then "Commit changes" with the message `Stage 1: rules and board`.
-4. Open Settings, then Pages. Choose "Deploy from a branch", branch `main`, folder `/ (root)`, and Save.
-5. After a few minutes your site is at `https://YOUR-USERNAME.github.io/yaan-golem/`.
+An independent chess engine and web chess platform, built as a learning and research project.
 
-Double-clicking index.html does not work: browsers block JavaScript modules from local files.
+**Play it:** https://priyanshu-sinha-95.github.io/yaan-golem/
 
-## Files
-- `index.html`: the page
-- `css/style.css`: appearance (follows your light or dark setting)
-- `src/rules/chess.js`: rules, FEN, legal moves, game results
-- `src/gui/app.js`: board and buttons
-- `src/engine/`: `evaluate.js` (scoring), `search.js` (move search), `worker.js` (background thread)
-- `tests/perft.js`: rule tests. With Node.js installed, run `npm test`
-- `package.json`: tells Node how to run the tests
+## Features
+
+- All standard chess rules, including castling, en passant and promotion
+- Draw detection: stalemate, repetition, fifty-move rule, insufficient material
+- Play against the engine as White or Black, or play with two people
+- Adjustable thinking time
+- Live evaluation, search depth, node count and best line
+- Undo, redo, board flip and FEN position loading
+
+## How the engine works
+
+- Iterative deepening with alpha-beta pruning
+- Quiescence search
+- Capture-first move ordering
+- Evaluation using material and piece-square tables
+- Runs in a Web Worker, so the page does not freeze
+
+## Project structure
+
+```
+index.html          Main page
+css/style.css       Appearance
+src/rules/          Chess rules
+src/engine/         Search, evaluation and background worker
+src/gui/            Board and controls
+tests/              Rule and engine tests
+package.json        Test command
+```
+
+## Running the tests
+
+With Node.js installed:
+
+```
+npm test
+```
+
+## Roadmap
+
+- [x] Stage 1: rules and interactive board
+- [x] Stage 2: first engine
+- [ ] Stage 3: stronger search and evaluation
+- [ ] Stage 4: complete interface
+- [ ] Stage 5: strength levels and personalities
+- [ ] Stage 6: analysis studio and openings
+- [ ] Stage 7: performance and benchmarking
+- [ ] Stage 8: final release
+
+## Current limitations
+
+This is an early version. The engine is weak compared with established engines such as Stockfish, and improving it is the goal of the coming stages.
