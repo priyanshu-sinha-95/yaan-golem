@@ -65,7 +65,7 @@ export function attacked(board, sq, by) {
 export const inCheck = (s, c = s.turn) =>
   attacked(s.board, s.board.indexOf(c === 'w' ? 'K' : 'k'), other(c));
 
-function pseudoMoves(s) {
+export function pseudoMoves(s) {
   const { board, turn } = s, out = [];
   board.forEach((p, from) => {
     if (colorOf(p) !== turn) return;
