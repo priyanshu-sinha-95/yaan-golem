@@ -19,8 +19,9 @@ An independent chess engine and web chess platform, built as a learning and rese
 
 - Iterative deepening with alpha-beta pruning
 - Quiescence search
-- Capture-first move ordering
-- Evaluation using material and piece-square tables
+- Transposition table, principal variation search, null move pruning and late move reductions
+- Check extension; capture, killer and history move ordering
+- Evaluation using material, piece-square tables, pawn structure, mobility and king safety
 - Runs in a Web Worker, so the page does not freeze
 
 ## Project structure
@@ -47,7 +48,7 @@ npm test
 
 - [x] Stage 1: rules and interactive board
 - [x] Stage 2: first engine
-- [ ] Stage 3: stronger search and evaluation
+- [x] Stage 3: stronger search and evaluation
 - [ ] Stage 4: complete interface
 - [ ] Stage 5: strength levels and personalities
 - [ ] Stage 6: analysis studio and openings
